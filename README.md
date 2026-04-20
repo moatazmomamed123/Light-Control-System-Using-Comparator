@@ -27,5 +27,5 @@ The LM324 is a 14-pin IC. In this project, we utilize one of its four internal o
 * **Pin 6:** Inverting Input (-).
 * **Pin 5:** Non-inverting Input (+).
 * **Pin 4:**  (Positive Supply).
-* **Pin 11:** Ground.
+* **Pin 11:** Ground
 
